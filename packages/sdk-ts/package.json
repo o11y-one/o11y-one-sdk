@@ -25,14 +25,14 @@
     "clean": "rm -rf dist *.tsbuildinfo"
   },
   "dependencies": {
-    "@bufbuild/protobuf": "^2.16.0",
-    "@connectrpc/connect": "^2.2.0",
-    "@connectrpc/connect-node": "^2.2.0",
-    "@connectrpc/connect-web": "^2.2.0",
+    "@bufbuild/protobuf": "^2.17.0",
+    "@connectrpc/connect": "^2.4.2",
+    "@connectrpc/connect-node": "^2.4.2",
+    "@connectrpc/connect-web": "^2.4.2",
     "@o11y-one/api-agentic": "workspace:*"
   },
   "devDependencies": {
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "publishConfig": {
     "access": "public",
